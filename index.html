@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rota Interior | Viagens Interestaduais</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a class="logo" href="index.html">Rota Interior</a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="#passagens">Passagens</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-principal">
+      <div class="container banner-conteudo">
+        <div>
+          <span class="selo">Passagens interestaduais</span>
+          <h1>Viaje com conforto e segurança</h1>
+          <p>A Rota Interior conecta cidades com horários convenientes, atendimento personalizado e compra fácil de passagens. Em todos os nossos veículos disponibilizamos ar-condicionado, wi-fi gratuito, água e café para seu conforto.</p>
+          <a class="botao-claro" href="#passagens">Ver passagens disponíveis</a>
+        </div>
+        <div class="caixa-formulario">
+          <h2>Busque sua próxima viagem</h2>
+          <form>
+            <div class="campo">
+              <label for="origem">Origem</label>
+              <select id="origem">
+                <option selected>Escolha uma origem</option>
+                <option>Capital</option>
+                <option>Santa Aurora</option>
+                <option>Vale Verde</option>
+                <option>Rio das Pedras</option>
+                <option>Serra Clara</option>
+                <option>Lagoa Bonita</option>
+                <option>Campo Novo</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="destino">Destino</label>
+              <select id="destino">
+                <option selected>Escolha um destino</option>
+                <option>Capital</option>
+                <option>Santa Aurora</option>
+                <option>Vale Verde</option>
+                <option>Rio das Pedras</option>
+                <option>Serra Clara</option>
+                <option>Lagoa Bonita</option>
+                <option>Campo Novo</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="dataViagem">Data da viagem</label>
+              <input id="dataViagem" type="date">
+            </div>
+            <a class="botao-principal" href="#passagens">Buscar passagens</a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-clara" id="passagens">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>Nossos destinos</h2>
+          <p>Escolha uma cidade, confira o valor da passagem e veja os detalhes do item selecionado.</p>
+        </div>
+        <div class="grade-cards">
+          <article class="card">
+            <img src="img/Santa Aurora.jpg" alt="Cidade de Santa Aurora">
+            <div class="card-conteudo">
+              <h3>Capital → Santa Aurora</h3>
+              <p>Via Vale Leste. Ônibus convencional. Saídas diárias às 06:00 e 14:30, com duração estimada de 2 horas.</p>
+              <p class="card-preco">R$ 42,00</p>
+              <a class="botao-principal" href="selecionado.html#santa-aurora">Ver detalhes</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/Vale Verde.jpg" alt="Cidade de Vale Verde">
+            <div class="card-conteudo">
+              <h3>Capital → Vale Verde</h3>
+              <p>Rota ecológica via Serra Baixa, com paradas nas principais localidades da região. Embarque de terça a domingo às 08:15 e 16:00.</p>
+              <p class="card-preco">R$ 48,00</p>
+              <a class="botao-principal" href="selecionado.html#vale-verde">Ver detalhes</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/Rio das Pedras.jpg" alt="Cidade de Rio das Pedras">
+            <div class="card-conteudo">
+              <h3>Capital → Rio das Pedras</h3>
+              <p>Percurso sem paradas até a histórica vila de pescadores. Ônibus semi-leito. Saídas às sextas, sábados e domingos às 09:00 e 17:30.</p>
+              <p class="card-preco">R$ 55,00</p>
+              <a class="botao-principal" href="selecionado.html#rio-das-pedras">Ver detalhes</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/Serra Clara.jpg" alt="Cidade de Serra Clara">
+            <div class="card-conteudo">
+              <h3>Capital → Serra Clara</h3>
+              <p>Percurso sem paradas. Ônibus semi-leito. Viagens disponíveis diariamente às 07:00, 12:00 e 19:00.</p>
+              <p class="card-preco">R$ 60,00</p>
+              <a class="botao-principal" href="selecionado.html#serra-clara">Ver detalhes</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/Lagoa Bonita.jpg" alt="Cidade de Lagoa Bonita">
+            <div class="card-conteudo">
+              <h3>Capital → Lagoa Bonita</h3>
+              <p>Caminho direto pela rodovia interestadual. Ônibus convencional. Saídas de hora em hora, das 07:30 até as 18:30.</p>
+              <p class="card-preco">R$ 52,00</p>
+              <a class="botao-principal" href="selecionado.html#lagoa-bonita">Ver detalhes</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/Campo Novo.jpg" alt="Cidade de Campo Novo">
+            <div class="card-conteudo">
+              <h3>Capital → Campo Novo</h3>
+              <p>Rota interligando os principais polos comerciais do interior. Ônibus convencional. Saídas de segunda a sexta às 06:45 e 15:15.</p>
+              <p class="card-preco">R$ 46,00</p>
+              <a class="botao-principal" href="selecionado.html#campo-novo">Ver detalhes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container grade-vantagens">
+        <div class="vantagem"><h2>Compra simples</h2><p>Escolha o destino, veja os detalhes e avance para a seleção da passagem.</p></div>
+        <div class="vantagem"><h2>Rotas regionais</h2><p>Ligamos a Capital com cidades do interior de forma prática e segura.</p></div>
+        <div class="vantagem"><h2>Atendimento próximo</h2><p>Comunicação direta, rápida, fácil e com suporte para a sua viagem.</p></div>
+      </div>
+    </section>
+
+    <section class="secao secao-clara" id="depoimentos">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>Depoimentos de clientes</h2>
+          <p>Opiniões fictícias para compor a atividade acadêmica.</p>
+        </div>
+        <div class="grade-depoimentos">
+          <blockquote class="depoimento"><p>“Uso a linha para visitar minha família no interior. O site facilita ver os horários antes de sair de casa.”</p><footer>Marina Alves</footer></blockquote>
+          <blockquote class="depoimento"><p>“A navegação é simples e os horários são muito convenientes para quem vai viajar.”</p><footer>Carlos Mendes</footer></blockquote>
+          <blockquote class="depoimento"><p>“Gostei porque funciona bem no celular. Consigo consultar em qualquer local.”</p><footer>Joana Ribeiro</footer></blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-site" id="contato">
+    <div class="container rodape-conteudo">
+      <div>
+        <h2>Rota Interior</h2>
+        <p>Venda de passagens de ônibus interestadual para municípios do interior.</p>
+      </div>
+      <div>
+        <p>Atendimento: contato@rotainterior.com.br</p>
+        <p><a href="index.html">Início</a> | <a href="#passagens">Passagens</a> | <a href="selecionado.html#santa-aurora">Item selecionado</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
